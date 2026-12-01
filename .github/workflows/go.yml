@@ -51,5 +51,5 @@ jobs:
       - name: check
         uses: golangci/golangci-lint-action@v8
         with:
-          version: v2.2
+          version: v2.15.0
           only-new-issues: true
